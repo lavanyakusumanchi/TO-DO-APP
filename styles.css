@@ -1,0 +1,162 @@
+body {
+    background: rgb(255, 255, 255);
+    background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, rgba(135,206,250,1) 100%);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .todo-container {
+    background: #f9f9f9;
+    width: 400px;
+    padding: 20px;
+    border: 2px solid #ffa07a; /* Salmon */
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    color: #8a2be2; /* Blue Violet */
+  }
+  
+  #input-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  #input-box {
+    width: calc(100% - 170px);
+    padding: 10px;
+    border: 1px solid #ff4500; /* Orange Red */
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 20px;
+    color: #4682b4; /* Steel Blue */
+    display: inline-block;
+    vertical-align: middle;
+  }
+  
+  #input-button {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #9370db; /* Medium Purple */
+    color: white;
+    display: inline-block;
+    vertical-align: middle;
+    width: 150px;  /* Increased width */
+  }
+  
+  #input-button:hover {
+    background-color: #40e0d0; /* Turquoise */
+  }
+  
+  #complete-all-container {
+    display: none;
+    margin: 10px 0;
+  }
+  
+  #complete-all-button {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff69b4; /* Hot Pink */
+    color: white;
+    width: 250px;
+  }
+  
+  #complete-all-button:hover {
+    background-color: #ff8c00; /* Dark Orange */
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+  }
+  
+  li {
+    border: 1px solid #4682b4; /* Steel Blue */
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    background: #f0e68c; /* Khaki */
+    color: #2e8b3cec; /* Sea Green */
+  }
+  
+  .edit-btn, .delete-btn, .complete-btn, .reopen-btn {
+    float: right;
+    cursor: pointer;
+    margin: 3px 6px;
+    border: none;
+    border-radius: 8px;
+    padding: 4px 3px;
+    background: none;
+    color: white;
+  }
+  
+  .edit-btn {
+    background-color: #4169e1; /* Royal Blue */
+  }
+  
+  .delete-btn {
+    background-color: #ff6347; /* Tomato */
+  }
+  
+  .complete-btn {
+    background-color: #ba55d3; /* Medium Orchid */
+  }
+  
+  .reopen-btn {
+    background-color: #20b2aa; /* Light Sea Green */
+  }
+  
+  .edit-btn:hover, .delete-btn:hover, .complete-btn:hover, .reopen-btn:hover {
+    opacity: 0.8;
+  }
+  
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+    border: 1px solid gray;
+    background-color: #d3d3d3; /* Light Grey */
+  }
+  
+  #completed-counter, #uncompleted-counter {
+    font-weight: bold;
+  }
+  
+  hr {
+    border: 1px solid #8a2be2; /* Blue Violet */
+  }
+
+  .input-field {
+    width: calc(100% - 170px);
+    padding: 10px;
+    border: 1px solid #ff4500; /* Orange Red */
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 20px;
+    color: #4682b4; /* Steel Blue */
+    display: inline-block;
+    vertical-align: middle;
+  }
+  
+  

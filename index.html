@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="todo-container">
+    <h1>To-Do List App</h1>
+    <div id="input-container">
+    <input type="text" id="input-box" class="input-field" placeholder="Enter a new task">
+    <button id="input-button">Add Task</button>
+  </div>
+
+
+    <div id="complete-all-container" style="display: none;">
+      <button id="complete-all-button">Mark All as Completed</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+    <div>
+      <br>
+      <span>Completed Tasks: <span id="completed-counter">0</span></span>
+      <span> | </span>
+      <span>Uncompleted Tasks: <span id="uncompleted-counter">0</span></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
